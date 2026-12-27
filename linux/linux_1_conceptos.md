@@ -25,13 +25,13 @@ nav_order: 1
 La estructura general del sistema de archivos de Linux puede representarse the esta manera.
 ```
 
-                                          ┌──────────────┐
-                                          │   root       │
-         ┌───────────────────┬────────────┴───────┬──────┴───────────┬──────────────────┐
-         │                   │                    │                  │                  │
-  ┌──────▼────┐      ┌───────▼──────┐     ┌───────▼──────┐    ┌──────▼──────┐    ┌──────▼─────┐
-  │    /home  │      │    /usr      │     │    /var      │    │    /opt     │    │   /mnt     │
-  └───────────┘      └──────────────┘     └──────────────┘    └─────────────┘    └────────────┘
+                                   ┌──────────────┐
+                                   │   root       │
+        ┌───────────────┬──────────┴───────┬──────┴─────────┬────────────────┐
+        │               │                  │                │                │
+ ┌──────▼────┐  ┌───────▼──────┐   ┌───────▼──────┐  ┌──────▼──────┐  ┌──────▼─────┐
+ │    /home  │  │    /usr      │   │    /var      │  │    /opt     │  │   /mnt     │
+ └───────────┘  └──────────────┘   └──────────────┘  └─────────────┘  └────────────┘
 ```
 
 El diseño, organización y jerarquía del sistema de archivos puede modificarse para satisfacer necesidades específicas de cada institución en particular.
@@ -71,7 +71,7 @@ Mounted on
 
 La estructura es similar en Ubuntu.
 
-## La Terminal 
+## La Terminal
 
 La terminal es el area de trabajo donde podemos escribir comandos para interactuar con el sistema.
 

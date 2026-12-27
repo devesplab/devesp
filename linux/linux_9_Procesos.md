@@ -68,7 +68,7 @@ No todos los procesos son iguales. Cada proceso se clasifica de acuerdo a su imp
 
 En cualquier momento dado pueden haber docenas o cientos de procesos activos en un sistema. Unix asigna a cada proceso un identificador numérico único para diferenciarlos y asi poder realizar un seguimiento y gestionarlo. El valor numérico es conocido como `PID`, el cual es un valor numérico asignado por el Kernel para identificar y manejar el proceso. El PID es muy útil para diagnosticar problemas que ocurren durante la ejecución de tareas que requieren arreglos u optimización. 
 
-Generalmente cada proceso tiene origen de un proceso padre el cual se conoce como `PPID`. Los procesos pueden crear subprocesos (procesos hijos). Cada proceso tiene un proceso padre, excepto el proceso inicial (normalmente con PID 1, conocido como init en un sistema Unix típico).
+Generalmente cada proceso tiene origen de un proceso padre el cual se conoce como `PPID`. Los procesos pueden crear procesos hijos. Cada proceso tiene un proceso padre, excepto el proceso inicial (normalmente con PID 1, conocido como init en un sistema Unix típico).
 
 Para ver la tabla de procesos activos usamos el comando `ps` y le agregamos algunas banderas para modificar la salida del comando.
 
@@ -114,7 +114,7 @@ CMD
 {: .highlight }
 El proceso  **init** es el proceso padre con valor numérico `1`.
 
-Es de notar que el primer proceso el la tabla arriba tiene `PID` igual a `1`, lo cual indica que es el proceso **init**, el cual es el proceso primario conocido como _**proceso padre**_. Luego siguen varios procesos con `PPID` igual a `1`, lo cual indica que son subprocesos (procesos hijos) del proceso **init**.
+Es de notar que el primer proceso el la tabla arriba tiene `PID` igual a `1`, lo cual indica que es el proceso **init**, el cual es el proceso primario conocido como _**proceso padre**_. Luego siguen varios procesos con `PPID` igual a `1`, lo cual indica que son procesos hijos del proceso **init**.
 
 ## El IPC (Comunicación Entre Procesos)
 
@@ -128,7 +128,7 @@ Hay varios mecanismos de IPC disponibles en los sistemas Unix, cada uno con sus 
 - **Colas de mensajes:** un método que permite que los procesos envíen y reciban mensajes en una estructura de cola. Los mensajes se pueden priorizar, lo que brinda más control sobre el orden en el que se procesan.
 - **Memoria compartida:** un segmento de memoria que se  puede compartir entre varios procesos, lo que les permite leer y escribir en el mismo espacio de memoria. Este método es muy eficiente ya que permite el acceso directo a los datos compartidos sin necesidad de copiarlos.
 - **Semáforos:** mecanismo de sincronización utilizado para controlar el acceso a recursos compartidos por parte de múltiples procesos. Ayudan a evitar condiciones de carrera al permitir que solo una cierta cantidad de procesos accedan a un recurso al mismo tiempo.
-- **Sockets:** aunque se utilizan principalmente para la comunicación a través de una red, los sockets de dominio Unix también se pueden utilizar para la comunicación entre procesos en la misma máquina, lo que permite la comunicación tanto por flujo como por datagrama.
+- **Sockets:** aunque se utilizan principalmente para la comunicación a través de una red, los sockets de dominio Unix también se pueden utilizar para la comunicación entre procesos en la misma máquina, lo que permite la comunicación tanto por flujo como por datagram.
 
 Estos métodos de IPC ofrecen diferentes ventajas y desventajas en términos de complejidad, rendimiento y facilidad de uso, lo que permite a los desarrolladores elegir el mecanismo más adecuado según los requisitos específicos de su aplicación.
 

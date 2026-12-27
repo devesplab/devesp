@@ -28,6 +28,7 @@ nav_order: 8
 **DESCRIPCION**
 
 En esta leccion:
+
 - Instalar VIM
 - Empezando VIM
 - Navegación de VIM
@@ -35,7 +36,7 @@ En esta leccion:
 - Usando VIM
 - Limitaciones de VIM
 
-VIM es abbreviación de "VI Improved" o "VI Mejorado".
+VIM es abreviación de "VI Improved" o "VI Mejorado".
 
 Muchos usuarios originalmente han usado el editor VI, pero luego el editor VIM se hizo disponible convirtiendose en un favorito de la comunidad de linux.
 
@@ -48,7 +49,7 @@ ninguna
 **REQUERIMIENTOS**
 
 Sistema de linux Ubuntu. <br>
-Alguos comandos requieren privilegios elevados.
+Algunos comandos requieren privilegios elevados.
 
 **ADVERTENCIA**
 
@@ -58,40 +59,44 @@ ninguna.
 
 En esta leccion usamos el sistema operativo Ubuntu.
 
-
 ## Instalar VIM
 
 El editor VIM pueden ser instalado en la linea de comandos con la utilidad para manejar paquetes que corresponde al sistema operativo.
 
-En Ubunu podemos hacer esto para instalar los editores:
-```
+En Ubuntu podemos hacer esto para instalar los editores:
+
+```bash
 -> sudo apt install vim
 ```
 
 En RedHat podemos hacer esto para instalar los editores:
-```
+
+```bash
 -> sudo yum install vim
 ```
 
-
 ## Empezando VIM
 
-Primero que nada aseguremonos que VIM esta presente en nuestro sistema usando el comando `which` para localizarlo.
-```
+Primero que nada asegurémonos que VIM esta presente en nuestro sistema usando el comando `which` para localizarlo.
+
+```bash
 devuser@ubuntu2204-1-devesp
 ~
 hist:243 -> which vim
 /usr/bin/vim
 ```
+
 Para empezar a usar VIM entramos el comando `vim` en la terminal
-```
+
+```bash
 devuser@ubuntu2204-1-devesp
 ~
 hist:243 -> vim
 ```
 
 El interfaz de texto empieza y vemos lo siguiente.
-```
+
+```bash
 ~
 ~
 ~
@@ -123,12 +128,13 @@ Una vez que hemos empezado el editor, estamos listos a interactuar con el.
 No se puede usar el ratón dentro del interfaz de VIM.
 
 Para mover el indicador dentro del interfaz de VIM, presiona las teclas h, j, k, y l como se muestra:
-```
-             ^
-             k              Pista: la llave h esta a la izquierda y mueve a la izquierda
-       < h       l >               la llave l esta a la derecha y mueve a la derecha
-             j                     la llave k mueve para arriba
-             v                     la llave j mueve para abajo  
+
+```bash
+        ^
+        k              Pista: la llave h esta a la izquierda y mueve a la izquierda
+  < h       l >               la llave l esta a la derecha y mueve a la derecha
+        j                     la llave k mueve para arriba
+        v                     la llave j mueve para abajo  
 ```
 
 Las teclas anteriores mueven el indicador una letra a la vez en la direccíon mostrada.
@@ -136,35 +142,36 @@ Las teclas anteriores mueven el indicador una letra a la vez en la direccíon mo
 ## Modos de Acción en VIM
 
 Los usos más generales de VIM incluyen las actividades siguientes:
+
 - Entrar una linea
 - Encontrar una linea usando el numero de linea
-- Mover de palabara en palabra
+- Mover de palabra en palabra
 - Buscar un patrón
 - Sustituir un patrón
 
 VIM tiene dos modos de editar: Entrar (Input) y Comando (Command).
 
-**Input** :: Este mode se activa al presionar la tecla `i`. En este modo podemos entrar texto para crear o actualzar un archivo .
+**Input** :: Este mode se activa al presionar la tecla `i`. En este modo podemos entrar texto para crear o actualizar un archivo .
 
 **Comando** :: Este modo es para entrar comandos para crear acciones que resaltan la funcionalidad de VIM. Entre otras cosas, podemos guardar los cambios hechos, o movernos de una linea a otra, reponer una palabra o grupo de palabras, y finalmente salir del editor cuando hemos terminado nuestro trabajo.
 
-La lista siguiente muestra varios de los comandos mas frequentes y útiles en el interfaz de vim.
+La lista siguiente muestra varios de los comandos mas frecuentes y útiles en el interfaz de vim.
 
 Moverse alrededor del editor:
 
-`i` 
+`i`
 : (insert) enters insert mode before the current cursor position
 
-`0` 
+`0`
 : moverse al principio de la línea
 
-`$` 
+`$`
 : moverse al final de la línea
 
-`w` 
+`w`
 : pasaremos a la siguiente palabra
 
-`b` 
+`b`
 : pasar a la palabra anterior
 
 Añadir, borrar, sustituir, desechar:
@@ -172,7 +179,7 @@ Añadir, borrar, sustituir, desechar:
 `a`
 : ingresa al modo de inserción después de la posición actual del cursor
 
-`A` 
+`A`
 : ingresa al modo de inserción después del último carácter imprimible de la línea actual
 
 `x`
@@ -217,24 +224,28 @@ Guardar y salir:
 Para empezar a editar, presionar la tecla `i` que indica insertar. 
 
 La parte izquierda abajo de la terminal muestra `INSERT`(insertar), lo cual indica podemos empezar a escribir.
-```
+
+```bash
 ~
 ~
 -- INSERT --
 ```
 
-Para guardar el archivo en cualquier momento, 
+Para guardar el archivo en cualquier momento,
+
 - presiona `ESC`  
 - entra la tecla `:` seguida for la letra `w`, seguida por el nombre del archivo
 - presiona `Enter`
-```
+
+```bash
 ~
 ~
 :w archivo1.txt
 ```
 
 Al presionar `Enter`, la parte izquierda abajo de la terminal cambia con un mensaje indicando que ha registrado el contenido.
-```
+
+```bash
 ~
 ~
 "archivo1.txt" [New] 1L, 14B written
@@ -243,11 +254,13 @@ Al presionar `Enter`, la parte izquierda abajo de la terminal cambia con un mens
 {: .note }
 Cada vez que entramos la tecla `:` ponemos VIM en modo de Comando.
 
-Una vez que hemos terminado, 
+Una vez que hemos terminado:
+
 - presiona `ESC`  
 - entra la tecla `:` seguida for la letra `q`
 - presiona `Enter`
-```
+
+```bash
 ~
 ~
 :q
@@ -257,14 +270,14 @@ Con esa acción volvemos al indicador en la terminal.
 
 ## Limitaciones de VIM
 
-Debido a su simplicidad, VIM no tiene las caracteristicas sofisticadas de otros editores que pueden usarse en tareas complejas de desarrollo de software. 
-VIM se usa genralmente en entornos de texto ANSI donde no hay necesidad de un interfaz gráfico.
+Debido a su simplicidad, VIM no tiene las características sofisticadas de otros editores que pueden usarse en tareas complejas de desarrollo de software. 
+VIM se usa generalmente en entornos de texto ANSI donde no hay necesidad de un interfaz gráfico.
 
 ## Conclusion
 
 VIM es un editor simple y versátil que vale la pena saber usar. La instalación es fácil y  requiere configuración mínima. A pesar de sus limitaciondes, es muy usado en la comunidad. Hay suficiente documentación y recursos de aprendizaje en línea.
 
-## Referencias 
+## Referencias
 
 ### Glosario De Comandos
 
@@ -276,16 +289,15 @@ vim
 nano
 : empezar el editor de NANO en la CLI
 
-### Referencias Utiles
-
-DevEsp :: Linux
-- https://docs.devesp.com/linux-en-espa%C3%B1ol/
+### Referencias Útiles
 
 Paginas Manuales
+
 - [vim](https://manpages.ubuntu.com/manpages/focal/en/man1/vim.1.html)
 - [set](https://manpages.ubuntu.com/manpages/focal/en/man1/set.1posix.html)
 
 Haz click en el enlace para ir al sitio red del editor.
+
 - [Vim](https://www.vim.org/)
 - [Libro para aprender Vim Gratis](https://riptutorial.com/ebook/vim)
 - [Vim color themes](https://github.com/rafi/awesome-vim-colorschemes)

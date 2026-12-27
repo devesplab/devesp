@@ -26,9 +26,10 @@ nav_order: 8
 **DESCRIPCION**
 
 En esta leccion:
-- Entender que es un Editor en Linux
-- Tipos de Editores
-- Disponibilidad de Editores
+
+* Entender que es un Editor en Linux
+* Tipos de Editores
+* Disponibilidad de Editores
 
 **DEPENDENCIAS**
 
@@ -46,7 +47,7 @@ ninguna.
 
 En esta leccion usamos el sistema operativo Ubuntu.
 
-## Entender que es un Editor en Linux 
+## Entender que es un Editor en Linux
 
 Un editor en Linux es una aplicación escrita con el propósito de trabajar con archivos de texto y otros formatos.
 
@@ -56,7 +57,7 @@ La mayoría de editores ofrecen un binario que puede ser instalado en varios sis
 
 ## Tipos de Editores
 
-Esta tabla enumera los editores mas comúnes y el tipo de interfaz que se requiere para usarlo.
+Esta tabla enumera los editores mas comunes y el tipo de interfaz que se requiere para usarlo.
 
 | Editor     | Interfaz | Requerimiento       | Platforma             | Licencia |
 |:-----------|:-------- |:--------------------|:----------------------|:---------|
@@ -91,7 +92,7 @@ En RedHat podemos hacer esto para instalar los editores:
 
 En el caso de VSCODE, SUBLIME y NOTEPAD++, se debe bajar del sitio de red correspondiente y luego usar el paquete bajado para instalar el editor. La sección de referencias en esta página contiene la lista de los sitios de read para cada aplicación.
 
-Luego para usar el editor deseado usamos el comando que lleva el nombre de la aplicacíon que es lo mismo en Ubuntu y RedHat.
+Luego para usar el editor deseado usamos el comando que lleva el nombre de la aplicación que es lo mismo en Ubuntu y RedHat.
 
 ```bash
 -> vim
@@ -122,10 +123,6 @@ vim, nano, emacs
 : empezar el editor que corresponde con el nombre del comando
 
 ### Referencias Útiles
-
-DevEsp :: Linux
-
-- https://docs.devesp.com/linux-en-espa%C3%B1ol/
 
 Paginas Manuales
 

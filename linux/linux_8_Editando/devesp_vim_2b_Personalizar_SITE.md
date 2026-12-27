@@ -32,7 +32,8 @@ Muchos usuarios originalmente han usado el editor VI, pero luego el editor VIM s
 
 VIM es un editor que usa un interfaz de texto. Tiene las características suficientes que cumple con las necesidades básicas de la mayoría de usuarios.
 
-En esta leccion:
+En esta lección:
+
 - Personalizaciones en VIM
 
 **DEPENDENCIAS**
@@ -42,7 +43,7 @@ ninguna
 **REQUERIMIENTOS**
 
 Sistema de linux Ubuntu. <br>
-Alguos comandos requieren privilegios elevados.
+Algunos comandos requieren privilegios elevados.
 
 **ADVERTENCIA**
 
@@ -63,7 +64,8 @@ Los ajustes discutidos aqui resaltan ciertas características visuales del edito
 Los ajustes de VIM discutidos en esta sección son opcionales. No se requieren para empezar usar VIM de manera immediata.
 
 Para resaltar el uso de VIM, creamos el archivo escondido `$HOME/.vimrc`con el contenido mostrado.
-```
+
+```bash
 syntax enable
 set nu
 set smartindent
@@ -98,33 +100,37 @@ softtabstop=n
 tabstop=n
 : establece el número de espacios para que un carácter <Tab> se muestre como 2 espacios
 
-
 ## Cambiar el Esquema de Color
 
 - [Vim clor schemes](https://linuxhandbook.com/vim-color-schemes/) -- DO NOT PUBLISH ON MY SITE
 
 Crea esta directorio.
-```
+
+```bash
 mkdir -p ~/.vim/colors/
 ```
 
 Clona este repositorio de git en el sistema local.
-```
+
+```bash
 -> git clone https://github.com/rafi/awesome-vim-colorschemes.git
 ```
 
 Cambia al directorio que contiene los archivos esquemas de colors 
-```
+
+```bash
 -> cd ~/workdir/awesome-vim-colorschemes/colors
 ```
 
 Copia los archivos `.vim` al directorio `~/.vim/colors/`.
-```
+
+```bash
 cp *.vim ~/.vim/colors/
 ```
 
 Al empezar VIM, puedes escribr la instrucción siguiente para obtener la lista de esquemas de colores disponibles.
-```
+
+```bash
 :colorscheme [space] [CTRLD-D]
 ```
 
@@ -163,7 +169,8 @@ challenger_deep    gotham             molokai            paramount          sola
 
 
 Para usar un esquema de color temporalmente, usa el comando siguiente.
-```
+
+```bash
 :colorscheme [scheme-name]
 ```
 
@@ -171,7 +178,7 @@ Para usar un esquema de color temporalmente, usa el comando siguiente.
 
 Cada individuo tiene preferencias. VIM ofrece un rango limitado de características que son suficientes para resaltar la experiencia del usuario.
 
-## Referencias 
+## Referencias
 
 ### Glosario De Comandos
 
@@ -180,16 +187,15 @@ Los comandos siguientes son usados frecuentemente en sesiones de Linux.
 set
 : comanod usado para poner en lugar ajustes de entorno
 
-### Referencias Utiles
-
-DevEsp :: Linux
-- https://docs.devesp.com/linux-en-espa%C3%B1ol/
+### Referencias Útiles
 
 Paginas Manuales
+
 - [vim](https://manpages.ubuntu.com/manpages/focal/en/man1/vim.1.html)
 = [set](https://manpages.ubuntu.com/manpages/focal/en/man1/set.1posix.html)
 
 Haz click en el enlace para ir al sitio red del editor.
+
 - [Vim](https://www.vim.org/)
 - [Libro para aprender Vim Gratis](https://riptutorial.com/ebook/vim)
 - [Vim color themes](https://github.com/rafi/awesome-vim-colorschemes)

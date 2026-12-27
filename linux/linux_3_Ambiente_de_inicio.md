@@ -61,9 +61,9 @@ hist:61 -> cd $HOME
 
 Para verificar que estamos en nuestro directorio hogar `$HOME` podemos usar varias opciones.
 
-- el comando `echo`
-- el comando `pwd`
-- la variable de ambiente `PWD` 
+* el comando `echo`
+* el comando `pwd`
+* la variable de ambiente `PWD` 
 
 ```bash
 devuser@ubuntu2204-1 [DevEsp]
