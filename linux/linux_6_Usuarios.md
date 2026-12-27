@@ -51,8 +51,8 @@ Dependiendo del radio de acción los usuarios en Linux tienen diferente clasific
 | Tipo De Usuario      | Esfera De Acción                 |
 | ---------------------| -------------------------------- |
 | Usuario Regular      | Reducido al directorio Hogar     |
-| Super Usuario        | Acceso completo al sistema       | 
-| Cuenta de Sistema    | Acceso a un proceo o aplicación  | 
+| Super Usuario        | Acceso completo al sistema       |
+| Cuenta de Sistema    | Acceso a un proceo o aplicación  |
 
 Un ejemplo the usuario regular es `devuser` que puede ser una cuenta local creada for el Administrador de Sistemas.
 

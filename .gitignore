@@ -1,6 +1,7 @@
 other_docs
 markdown*
 *BAK*
+test*
 *scratch*
 scratch/
 _site/
@@ -9,3 +10,4 @@ _site/
 vendor/
 .ruby-version
 .vscode/
+cheathseet.markdown.md

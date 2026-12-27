@@ -36,6 +36,7 @@ Apache Maven puede ser instalado por la mayoría de los administradores de paque
 Puede instalar la distribución en cualquier carpeta de su elección siempre y cuando que tenga permisos de escritura.
 
 En esta lección exploraremos lo siguiente:
+
 - obtener la distribución maven
 - descomprimir la distribución
 - instalar el binario maven
