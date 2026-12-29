@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Implementación Ansible
-permalink: /implementacion-de-ansible/
+title: Provisión Ansible
+permalink: /provision-de-ansible/
 parent: Ansible
 has_children: false
 has_toc: false
@@ -9,7 +9,7 @@ nav_order: 2
 ---
 
 
-# Implementacion de Ansible
+# Instalacion y Configuración de Ansible
 {: .no_toc }
 
 <details open markdown="block">
