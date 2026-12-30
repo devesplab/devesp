@@ -8,7 +8,6 @@ has_toc: false
 nav_order: 3
 ---
 
-# Instalacion y Configuración de Minikube
 {: .no_toc }
 
 <details open markdown="block">
@@ -21,22 +20,53 @@ nav_order: 3
 </details>
 
 ---
-## First Subtitle
 
-This is the first section of the document.
-## Second Subtitle
+## Instalacion y Configuración de Minikube
 
-Second section of the document.
+Una forma sencilla de configurar Minikube en macOS es instalarlo con **Homebrew** y usar **Docker Desktop** como controlador:
 
-## Third Subtitle
+**Comprueba los requisitos:** Necesitas una versión compatible de macOS, conexión a Internet y suficientes recursos libres (al menos 2 CPU, 2 GB de memoria y 20 GB de espacio en disco). Instala e inicia Docker Desktop. <citation src="2"></citation>
 
-And this third section of the document.
+Instala Minikube en MacOS:
 
-## Fourth Subtitle
- 
-Some interesting examples follow.
+   ```bash
+   brew install minikube
+   ```
 
-{: .note }
-Currently, the navigation structure is limited to 3 levels: grandchild pages cannot themselves have child pages.
+Inicia el clúster local de Kubernetes:
+
+   ```bash
+   minikube start --driver=docker
+   ```
+
+   La primera vez puede tardar un poco porque se descargan los componentes necesarios. <citation src="2"></citation>
+
+Comprueba que esté en ejecución:
+
+   ```bash
+   minikube status
+   ```
+
+Usa Kubernetes:
+
+Si ya tienes `kubectl`, prueba:
+
+   ```bash
+   kubectl get nodes
+   ```
+
+   O usa la versión que proporciona Minikube:
+
+   ```bash
+   minikube kubectl -- get nodes
+   ```
+
+   Minikube puede proporcionar `kubectl` de esta manera si no lo has instalado por separado. <citation src="2"></citation>
+
+Para detener el clúster más adelante, ejecuta `minikube stop`.
+
+## Referencias
+
+- Documentacion en linea de [Minikube](https://minikube.sigs.k8s.io/docs/start)
 
 [Return to main page]({{site.baseurl}}/).

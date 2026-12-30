@@ -14,7 +14,6 @@ has_toc: false
  <a href="../news">News</a>  
 </div> 
 
-# PostgreSQL
 {: .no_toc }
 
 <details open markdown="block">
@@ -26,7 +25,9 @@ has_toc: false
 {:toc}
 </details>
 
-# Conceptos Fundamentales de PostgreSQL
+---
+
+## Conceptos Fundamentales de PostgreSQL
 
 PostgreSQL es un sistema de gestión de bases de datos relacional y objeto-relacional, conocido por su robustez, flexibilidad y cumplimiento de estándares. Es ampliamente utilizado en aplicaciones empresariales y web debido a su capacidad para manejar grandes volúmenes de datos y su compatibilidad con múltiples lenguajes de programación.
 PostgreSQL es una herramienta esencial para desarrolladores y administradores de bases de datos, y es ampliamente adoptada en la industria del software. En esta sección, exploraremos los conceptos básicos de PostgreSQL, su importancia en el desarrollo de aplicaciones y cómo se utiliza para gestionar bases de datos.
@@ -67,4 +68,4 @@ Siendo PostgreSQL una base de datos robusta, es importante monitorear su rendimi
 
 Algunas de las herramientas de monitoreo populares para PostgreSQL incluyen pgAdmin, Prometheus y Grafana. Estas herramientas permiten a los administradores de bases de datos visualizar el rendimiento en tiempo real y realizar ajustes según sea necesario. 
 
-[Return to main page]({{site.baseurl}}/).
+[Return to main page]({{site.baseurl}}/)
