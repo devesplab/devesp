@@ -2,9 +2,10 @@
 layout: default
 title: DevOps
 permalink: /devops-en-español/
-nav_order: 1
+parent: Articulos
 has_children: false
 has_toc: false
+nav_order: 1
 last_modified_date: Sun 2023May28 20:15:35 PDT
 ---
 

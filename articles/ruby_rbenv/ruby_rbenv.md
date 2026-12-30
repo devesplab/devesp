@@ -5,7 +5,7 @@ permalink: /ruby_rbev/
 parent: Articulos
 has_children: false
 has_toc: false
-nav_order: 1
+nav_order: 11
 ---
 
 ## Propósito de RBENV
