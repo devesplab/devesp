@@ -459,13 +459,21 @@ No te preocupes. Las partes 6 y 7 muestran cómo mover o deshacer commits de for
 
 ## Siguiente en esta ruta
 
-- Git Track 05: Trabajar con remotos
+- Track 05: [Trabajar con remotos](./git-learning-track/article_git-track-05_working_with_remotes_ESP_20261122.md)
 
 ## Referencias
 
-- Documentación de Git, "Branches in a Nutshell": https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell
-- Documentación de Git, "Basic Branching and Merging": https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging
-- Documentación de Git, `git merge`: https://git-scm.com/docs/git-merge
-- Documentación de Git, `git switch`: https://git-scm.com/docs/git-switch
+Documentación de Git:
+
+- [Branches in a Nutshell](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
+- [Basic Branching and Merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
+
+Páginas Manuales de Git en linea:
+
+- [git-branch](https://git-scm.com/docs/git-branch/es)
+- [git-status](https://git-scm.com/docs/git-status/es)
+- [git-whatchanged](https://git-scm.com/docs/git-whatchanged/es)
+- [git-merge](https://git-scm.com/docs/git-merge)
+- [git-switch](https://git-scm.com/docs/git-switch)
 
 [Return to main page]({{site.baseurl}}/)

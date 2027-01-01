@@ -398,13 +398,19 @@ El servicio rechazó tus credenciales. La parte 8 cubre las llaves SSH y los tok
 
 ## Siguiente en este itinerario
 
-- Git Track 06: Deshacer cambios de forma segura
+- Track 06: [Deshacer cosas de forma segura](./git-learning-track/article_git-track-06_undoing_things_safely_ESP_20261122.md)
+ura
 
 ## Referencias
 
-- Git documentation, "Working with Remotes": https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes
-- Git documentation, `git remote`: https://git-scm.com/docs/git-remote
-- Git documentation, `git push`: https://git-scm.com/docs/git-push
-- Git documentation, `git fetch`: https://git-scm.com/docs/git-fetch
+Documentación de Git:
+
+- [Trabajar con Remotos](https://git-scm.com/book/es/v2/Fundamentos-de-Git-Trabajar-con-Remotos)
+
+Páginas Manuales de Git en linea
+
+- [git-remote](https://git-scm.com/docs/git-remote)
+- [git-push](https://git-scm.com/docs/git-push)
+- [git-fetch](https://git-scm.com/docs/git-fetch)
 
 [Return to main page]({{site.baseurl}}/)

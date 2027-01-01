@@ -24,9 +24,9 @@ nav_order: 10
 
 ## Handlers, bucles e includes en Ansible
 
-Thu 2026Dec10 15:05:40 PST
+<!-- Thu 2026Dec10 15:05:40 PST
 Tags ......: ansible, handlers, notify, loop, loop_control, include_tasks, import_tasks, howto, learning-track, ansible-track  
-Aplica a : ansible-core 2.x (los ejemplos se ejecutaron con ansible-core 2.16.3 en Ubuntu 24.04)  
+Aplica a : ansible-core 2.x (los ejemplos se ejecutaron con ansible-core 2.16.3 en Ubuntu 24.04)   -->
 
 Cómo reaccionar a los cambios con handlers, repetir una tarea sobre una lista o un diccionario con `loop`, y dividir un playbook largo en archivos reutilizables con `include_tasks`, `import_tasks` e `import_playbook`. Esta es la parte 10 de la ruta de aprendizaje de Ansible.
 

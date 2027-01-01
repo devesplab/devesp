@@ -25,9 +25,9 @@ nav_order: 14
 
 ## Crea, verifica, modifica y transfiere archivos tar con tar
 
-Wed 2026Nov25 21:13:20 PST
+<!-- Wed 2026Nov25 21:13:20 PST
 Tags ......: tar, archive, tgz, gzip, ssh, backup, cli  
-Aplica a : GNU tar 1.35 (Linux); notas sobre bsdtar (macOS)  
+Aplica a : GNU tar 1.35 (Linux); notas sobre bsdtar (macOS)   -->
 
 Crea archivos .tar y .tgz, lístalos y verifícalos, agrega archivos a un archivo tar ya existente, elimina archivos de él, y copia archivos tar o directorios completos entre dos sistemas por SSH.
 

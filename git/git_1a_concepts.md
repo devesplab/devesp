@@ -198,27 +198,26 @@ Tu versión puede ser distinta. Los ejemplos del track asumen Git 2.x, y las fun
 - El historial de Git no es una copia de seguridad de tus archivos. El trabajo sin confirmar no está en el historial en absoluto, y una copia remota es tan segura como el servidor que la aloja.
 - Los comandos de la tabla anterior son reales y pueden destruir trabajo. Ejecútalos solo en un repositorio donde sepas qué está sin confirmar, y usa primero las opciones de simulación cuando existan.
 
-## Siguiente en esta ruta
-
-- Track 01: Qué es Git y tu primer repositorio
-- Track 02: Configuración de Git
-- Track 03: Flujo de trabajo diario con Git
-- Track 04: Ramas y fusión
-- Track 05: Trabajar con remotos
-- Track 06: Deshacer cosas de forma segura
-- Track 07: Rebase e historial limpio
-- Track 08: Claves SSH y autenticación
-
 ## Referencias
 
-- [Pro Git: ¿Qué es Git?](https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F)
-- [Documentación de Git: git-reflog](https://git-scm.com/docs/git-reflog)
-- [Documentación de Git: git-push](https://git-scm.com/docs/git-push)
-- [Documentación de Git: gitignore](https://git-scm.com/docs/gitignore)
-- [Documentación de Git: git-reset](https://git-scm.com/docs/git-reset)
-- [Documentación de Git: git-clean](https://git-scm.com/docs/git-clean)
-- [Documentación de Git: git-rebase](https://git-scm.com/docs/git-rebase)
-- [Documentación de Git: git-clone](https://git-scm.com/docs/git-clone)
-- [Documentación de Git: git-config](https://git-scm.com/docs/git-config)
+Documentación de GitHub:
 
-[Return to main page]({{site.baseurl}}/).
+- [Documentación de GitHub](https://docs.github.com/es) en Español
+
+Libro de Pro Git en linea:
+
+- Libro [Pro Git](https://git-scm.com/book/es/v2) en Español
+- [Pro Git: ¿Qué es Git?](https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F)
+
+Páginas Manuales de Git en linea:
+
+- [git-reflog](https://git-scm.com/docs/git-reflog)
+- [git-push](https://git-scm.com/docs/git-push)
+- [gitignore](https://git-scm.com/docs/gitignore)
+- [git-reset](https://git-scm.com/docs/git-reset)
+- [git-clean](https://git-scm.com/docs/git-clean)
+- [git-rebase](https://git-scm.com/docs/git-rebase)
+- [git-clone](https://git-scm.com/docs/git-clone)
+- [git-config](https://git-scm.com/docs/git-config)
+
+[Return to main page]({{site.baseurl}}/)

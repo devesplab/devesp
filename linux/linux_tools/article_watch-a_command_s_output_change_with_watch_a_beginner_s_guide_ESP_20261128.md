@@ -21,7 +21,7 @@ nav_order: 15
 {:toc}
 </details>
 
---- 
+---
 
 ## Observa los cambios en la salida de un comando con watch: guía para principiantes
 

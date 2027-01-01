@@ -423,14 +423,19 @@ Reescribiste commits que existen en el servidor. Haz pull y merge, o, en una ram
 
 ## Siguiente en este recorrido
 
-- Git Track 07: Rebase e historial limpio
+- Track 07: [Rebase e historial limpio](git/git-learning-track/article_git-track-07_rebase_and_clean_history_ESP_20261122.md)
 
 ## Referencias
 
-- Documentación de Git, "Undoing Things": https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things
-- Documentación de Git, "Reset Demystified": https://git-scm.com/book/en/v2/Git-Tools-Reset-Demystified
-- Documentación de Git, `git reset`: https://git-scm.com/docs/git-reset
-- Documentación de Git, `git revert`: https://git-scm.com/docs/git-revert
-- Documentación de Git, `git reflog`: https://git-scm.com/docs/git-reflog
+Documentación de Git:
+
+- [Deshacer Cosas](https://git-scm.com/book/es/v2/Fundamentos-de-Git-Deshacer-Cosas)
+- [Reiniciar Desmitificado](https://git-scm.com/book/es/v2/Herramientas-de-Git-Reiniciar-Desmitificado)
+
+Páginas Manuales de Git en linea:
+
+- [git-reset](https://git-scm.com/docs/git-reset/es)
+- [git-revert](https://git-scm.com/docs/git-revert)
+- [git-reflog](https://git-scm.com/docs/git-reflog)
 
 [Return to main page]({{site.baseurl}}/)

@@ -122,8 +122,10 @@ el acceso.
 
 ## Referencias
 
-- Documentación de GitHub: "Suspending and unsuspending users" (guía de administración del sitio de GitHub Enterprise Server)
-- Documentación de GitHub: "Command-line utilities" (`ghe-user-suspend`, `ghe-user-unsuspend`)
-- Documentación de GitHub: API REST, "Enterprise administration" (usuarios: suspender y reactivar)
+Documentación de GitHub:
+
+- "Suspending and unsuspending users" (guía de administración del sitio de GitHub Enterprise Server)
+- "Command-line utilities" (`ghe-user-suspend`, `ghe-user-unsuspend`)
+- API REST, "Enterprise administration" (usuarios: suspender y reactivar)
 
 [Return to main page]({{site.baseurl}}/)

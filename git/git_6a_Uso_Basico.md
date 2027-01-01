@@ -39,9 +39,11 @@ Usamos el cliente de Git >= 2.0
 Supongamos que tenemos una fuente de código en la que deseamos implementar control de revision.
 
 Lo primero que hacemos es cambiar a esa carpeta que contiene el código.
+
 ```bash
 -> cd myApp
 ```
+
 Inicializar repositorio:
 
 ```bash
@@ -72,10 +74,10 @@ Confirmar cambios en un archivo:
 git commit -am"mis actualizaciones"
 ```
 
-Ahora tenemos que mandar nuestro fuente de código a un origen. <br>
+Ahora tenemos que mandar nuestro fuente de código a un origen.
 
 {: .note }
-En Git, `origin` [origen] es el apodo predeterminado del repositorio remoto al que está conectado tu repositorio local.
+En Git, `origin` (origen) es el apodo predeterminado del repositorio remoto al que está conectado tu repositorio local.
 
 Procedamos a agregar un origen:
 
@@ -118,10 +120,13 @@ En nuestro ordenador local es fácil empezar usar git para control de revision.
 En este ejemplo básico, creamos un directorio, cambiamos a ese directorio y lo inicializamos para que este bajo control de revision con git.
 
 ```bash
--> mkdir data
--> cd data
--> git init
+mkdir data
+
+cd data
+
+git init
 ```
+
 A partir de este momento tenemos la habilidad de registrar todo cambio hecho a los datos del repositorio.
 
 El comando `git init` crea el directorio escondido `.git`
@@ -296,8 +301,8 @@ devuser@ubuntu2204-2-devesp  git(main)
 -> echo "Hello, Devesp!" > hello.txt
 ```
 
-Y
- ahora empujamos el nuevo cambio.
+Y ahora empujamos el nuevo cambio.
+
 ```bash
 devuser@ubuntu2204-2-devesp  git(main)
 ~/data
@@ -336,7 +341,7 @@ Una vez que nuestro trabajo como desarrolladores crece en complejidad, es necesa
 
 Los comandos siguientes son usados frecuentemente en sesiones de Linux.
 
-git 
+git
 : cliente de github para la manipulación local de control de version de repositorios de github
 
 ### Referencias Utiles
@@ -351,4 +356,4 @@ Referencias en línea:
 - Client de [git](https://git-scm.com/docs/git)
 - Parámetros de [git-config](https://git-scm.com/docs/git-config/2.22.0)
 
-[Return to main page]({{site.baseurl}}/).
+[Return to main page]({{site.baseurl}}/)

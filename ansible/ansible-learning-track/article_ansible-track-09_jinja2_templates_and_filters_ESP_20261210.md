@@ -32,7 +32,7 @@ Cómo generar archivos de configuración a partir de plantillas y cómo dar form
 
 ## Requisitos previos
 
-- Las partes 2 a 4 de esta ruta: 
+- Las partes 2 a 4 de esta ruta:
   - [Tu primer playbook de Ansible](article_ansible-track-02_your_first_ansible_playbook_ESP_20261122.md)
   - [Fundamentos del inventario de Ansible: hosts, grupos, group_vars y host_vars](article_ansible-track-03_ansible_inventory_basics_ESP_20261122.md)
   - [Explicación de la precedencia de variables en Ansible](article_ansible-track-04_variable_precedence_explained_ESP_20261122.md)

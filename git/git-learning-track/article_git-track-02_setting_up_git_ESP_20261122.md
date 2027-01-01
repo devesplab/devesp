@@ -32,7 +32,7 @@ Dile a Git quién eres, elige valores predeterminados razonables, agrega atajos 
 ## Requisitos previos
 
 - Git instalado. Compruébalo con `git --version`.
-- La parte 1, "What Git Is and Your First Repository", es útil, pero esta parte funciona por sí sola.
+- La parte 1, [Qué es Git y tu primer repositorio](./article_git-track-01_what_git_is_and_your_first_repository_ESP_20261122.md), es útil, pero esta parte funciona por sí sola.
 - Un editor de texto con el que te sientas cómodo. El ejemplo usa `nano`.
 
 ## Contexto
@@ -298,12 +298,20 @@ Ejecutaste un comando que necesita un mensaje sin `-m`, y tu editor es `vi`. En 
 
 ## Siguiente en esta ruta
 
-- Git Track 03: Flujo de trabajo diario con Git
+- Track 03: [Flujo de trabajo diario con Git](./git-learning-track/article_git-track-03_everyday_git_workflow_ESP_20261122.md)
 
 ## Referencias
 
-- Git documentation, "First-Time Git Setup": https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
-- Git documentation, `git config`: https://git-scm.com/docs/git-config
-- Git documentation, "Git Aliases": https://git-scm.com/book/en/v2/Git-Basics-Git-Aliases
+Documentación de Git:
+
+- [Configurando Git por primera vez](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Configurando-Git-por-primera-vez)
+
+Páginas Manuales de Git en linea:
+
+- [git-init](https://git-scm.com/docs/git-init/es)
+- [git-status](https://git-scm.com/docs/git-status/es)
+- [git-commit](https://git-scm.com/docs/git-commit/es)
+- [git-config](https://git-scm.com/docs/git-config/es)
+- [Alias de Git](https://git-scm.com/book/es/v2/Fundamentos-de-Git-Alias-de-Git)
 
 [Return to main page]({{site.baseurl}}/)

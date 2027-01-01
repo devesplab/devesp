@@ -820,9 +820,4 @@ Las dos huellas deben ser iguales a las de la tabla de referencia. En macOS, usa
 - Mozilla Bugzilla, adición a NSS: https://bugzilla.mozilla.org/show_bug.cgi?id=1693173
 - Mozilla Bugzilla, tratamiento EV: https://bugzilla.mozilla.org/show_bug.cgi?id=1693175
 
-## Historial de revisiones
-
-- 2026May25 -- versión inicial (fecha de creación del documento original)
-- 2026Dec10 -- reestructurado al formato actual de artículos. Comandos probados en Ubuntu 24.04 (arm64) y macOS; corregidos `trust --version`, el patrón `grep` con `|`, el `find` de `cacerts`, el formato de salida de `s_client` y el comportamiento de `security` ante un certificado ausente
-
 [Return to main page]({{site.baseurl}}/)

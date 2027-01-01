@@ -489,9 +489,4 @@ La primera línea debe mostrar la versión y los formatos de serialización incl
 
 - Proyecto tokei, repositorio y documentación: https://github.com/XAMPPRocky/tokei
 
-## Historial de revisiones
-
-- Sin fecha -- borrador original (el documento no traía fecha)
-- 2026Dec10 -- reestructurado al formato actual de artículos. Probado en macOS (tokei 14.0.0) y en Ubuntu 24.04 (tokei 12.1.2 compilado con cargo). Corregidos: la instalación en Ubuntu (el binario precompilado ya no existe), la descripción de `-C`, los patrones de exclusión sin comillas y el nombre de un repositorio de ejemplo
-
 [Return to main page]({{site.baseurl}}/)

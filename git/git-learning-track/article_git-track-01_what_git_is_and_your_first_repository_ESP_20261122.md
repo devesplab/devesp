@@ -34,7 +34,7 @@ Qué hace Git, los tres lugares donde vive tu trabajo, y cómo crear un reposito
 - Git instalado. Compruébalo con `git --version`.
 - Una terminal y un editor de texto.
 - Git necesita un nombre y un correo electrónico antes de que puedas hacer commits. Si aún no los has configurado, salta a la parte 2, "Setting Up Git", y vuelve aquí. Los ejemplos de este artículo usan `jdoe <jdoe@example.com>`.
-- Soltura con `cd`, `ls` y `cat`. La parte 3 de la ruta Shell and Data Formats los cubre.
+- Soltura con `cd`, `ls` y `cat`. Ver la ruta Shell para aprender.
 
 ## Contexto
 
@@ -355,9 +355,20 @@ El cambio aún no está guardado. Un commit solo incluye lo que preparaste con `
 
 ## Referencias
 
-- Git documentation, "Getting Started - What is Git?": https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
-- Git documentation, `git status`: https://git-scm.com/docs/git-status
-- Git documentation, `git commit`: https://git-scm.com/docs/git-commit
-- Git documentation, `git log`: https://git-scm.com/docs/git-log
+Documentación de Git:
+
+- [Fundamentos de Git](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Fundamentos-de-Git)
+
+Páginas Manuales de Git en linea:
+
+- [git-commit](https://git-scm.com/docs/git-commit/es)
+- [git-status](https://git-scm.com/docs/git-status/es)
+- [git-diff](https://git-scm.com/docs/git-diff/es)
+- [git-whatchanged](https://git-scm.com/docs/git-whatchanged/es)
+
+Libro Pro Git:
+
+- Libro [Pro Git](https://git-scm.com/book/es/v2) en Español
+- [Fundamentos de Git - Ver el Historial de Confirmaciones](https://git-scm.com/book/es/v2/Fundamentos-de-Git-Ver-el-Historial-de-Confirmaciones)
 
 [Return to main page]({{site.baseurl}}/)

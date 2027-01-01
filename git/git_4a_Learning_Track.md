@@ -43,4 +43,19 @@ La documentación oficial de Git está en [git-scm.com/docs](https://git-scm.com
 
 Espero que este contenido te sea útil.
 
+## Lista de Modulos de Aprendizaje de Git
+
+El siguiente paso es traverzar la **Ruta de Aprendizaje de Git**
+
+- Track 01: [Qué es Git y tu primer repositorio](./article_git-track-01_what_git_is_and_your_first_repository_ESP_20261122.md)
+- Track 02: [Configuración de Git](./git-learning-track/article_git-track-02_setting_up_git_ESP_20261122.md)
+- Track 03: [Flujo de trabajo diario con Git](./git-learning-track/article_git-track-03_everyday_git_workflow_ESP_20261122.md)
+- Track 04: [Ramas y fusión](./git-learning-track/article_git-track-04_branches_and_merging_ESP_20261122.md)
+- Track 05: [Trabajar con remotos](./git-learning-track/article_git-track-05_working_with_remotes_ESP_20261122.md)
+- Track 06: [Deshacer cosas de forma segura](./git-learning-track/article_git-track-06_undoing_things_safely_ESP_20261122.md)
+- Track 07: [Rebase e historial limpio](git/git-learning-track/article_git-track-07_rebase_and_clean_history_ESP_20261122.md)
+- Track 08: [Claves SSH y autenticación](./git-learning-track/article_git-track-08_ssh_keys_and_authentication_ESP_20261122.md)
+
+La puerta esta abierta. Eventualmente agregaremos mas modulos.
+
 [Return to main page]({{site.baseurl}}/)
