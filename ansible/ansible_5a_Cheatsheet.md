@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Trucos Técnicos de Ansible
-permalink: /cheatsheet_cheatsheet/
+permalink: /cheatsheet_ansible/
 parent: Ansible
 has_children: false
 has_toc: false

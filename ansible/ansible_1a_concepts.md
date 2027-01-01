@@ -23,8 +23,8 @@ nav_order: 1
 
 ## Conceptos, principios y buenas prácticas de Ansible  
 
-Tags ......: ansible, automation, idempotence, inventory, playbooks, best-practices  
-Aplica a : ansible-core 2.20 (ejemplos probados en lab-scratch); los conceptos aplican a las versiones actuales de ansible-core  
+<!-- Tags ......: ansible, automation, idempotence, inventory, playbooks, best-practices  
+Aplica a : ansible-core 2.20 (ejemplos probados en lab-scratch); los conceptos aplican a las versiones actuales de ansible-core   -->
 
 Este artículo explica las ideas detrás de Ansible antes de ejecutar cualquier comando. Léelo una vez ahora y vuelve a él cuando una parte posterior use un término que no reconozcas. Cubre qué hace Ansible, el vocabulario, la idea de idempotencia, cómo se relacionan inventarios, plays, tareas y módulos, y las prácticas que mantienen los playbooks seguros y legibles.
 
