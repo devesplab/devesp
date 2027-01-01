@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Implementación Ansible
-permalink: /implementacion-de-ansible/
+title: Uso Basico De Ansible
+permalink: /basic-ansible/
 parent: Ansible
 has_children: false
 has_toc: false
-nav_order: 5
+nav_order: 6
 ---
 
 {: .no_toc }
@@ -21,7 +21,7 @@ nav_order: 5
 
 ---
 
-## Guia Rapida De Ansible Playbook
+## Guia Rapida De Ansible
 
 Esta guia rapida sigue
 

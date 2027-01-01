@@ -1,14 +1,12 @@
 ---
 layout: default
 title: Uso Básico de Git
-permalink: /basico-git/
+permalink: /basic-git/
 parent: Git
 has_children: false
 has_toc: false
 nav_order: 2
 ---
-
-## Uso Básico de Git
 
 {: .no_toc }
 
@@ -22,6 +20,8 @@ nav_order: 2
 </details>
 
 ---
+
+## Uso Básico de Git
 
 En esta página discutimos lo siguiente:
 
