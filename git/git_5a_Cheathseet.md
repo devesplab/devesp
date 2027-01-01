@@ -8,8 +8,6 @@ has_toc: false
 nav_order: 3
 ---
 
-#  Trucos Técnicos de Git
-
 {: .no_toc }
 
 <details open markdown="block">
@@ -22,6 +20,8 @@ nav_order: 3
 </details>
 
 ---
+
+# Trucos Técnicos de Git
 
 ## Flujo direccional de Git
 
@@ -39,9 +39,14 @@ git commit client only     solo registra los cambios en el espacio de trabajo lo
 
 Se puede acceder a un repositorio git remoto de varias maneras según el protocolo:
 
-- <git://example.com/proj/project.git>
-- <https://example.com/proj/project.git>
-- <ssh://user@example.com/proj/project.git>
+protocolo git
+: <git://example.com/proj/project.git>
+
+protocolo https
+: <https://example.com/proj/project.git>
+
+protocolo ssh
+: <ssh://user@example.com/proj/project.git>
 
 Cada ejemplo utiliza un protocolo diferente.<br>
 La manera mas frequente de acceso es `HTTPS`.

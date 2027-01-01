@@ -414,13 +414,18 @@ Reescribiste commits que ya existen en el servidor. En una rama que solo usas t�
 
 ## Siguiente en esta serie
 
-- Git Track 08: Claves SSH y autenticación
+- Track 08: [Claves SSH y autenticación](./git-learning-track/article_git-track-08_ssh_keys_and_authentication_ESP_20261122.md)
 
 ## Referencias
 
-- Git documentation, "Rebasing": https://git-scm.com/book/en/v2/Git-Branching-Rebasing
-- Git documentation, "Rewriting History": https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History
-- Git documentation, `git rebase`: https://git-scm.com/docs/git-rebase
-- Git documentation, `git cherry-pick`: https://git-scm.com/docs/git-cherry-pick
+Documentación de Git:
+
+- [Reorganizar el Trabajo Realizado](https://git-scm.com/book/es/v2/Ramificaciones-en-Git-Reorganizar-el-Trabajo-Realizado)
+- [Reescribiendo la Historia](https://git-scm.com/book/es/v2/Herramientas-de-Git-Reescribiendo-la-Historia)
+
+Páginas Manuales de Git en linea:
+
+- [git-rebase](https://git-scm.com/docs/git-rebase)
+- [git-cherry-pick](https://git-scm.com/docs/git-cherry-pick)
 
 [Return to main page]({{site.baseurl}}/)

@@ -567,8 +567,8 @@ Para apagar la prueba, ejecuta `crontab -e` y borra la línea de prueba, o resta
 ## Referencias
 
 - `man 5 crontab` (el formato del archivo crontab y sus reglas), `man 1 crontab` y `man 8 cron` en tu sistema
-- Manual de referencia de GNU Bash, "Bourne Shell Builtins" (`exit`): https://www.gnu.org/software/bash/manual/html_node/Bourne-Shell-Builtins.html
-- Manual de referencia de GNU Bash, "The Set Builtin" (`set -e`, `set -u`, `set -o pipefail`): https://www.gnu.org/software/bash/manual/html_node/The-Set-Builtin.html
+- Manual de referencia de GNU Bash, [Bourne Shell Builtins" (`exit`)](https://www.gnu.org/software/bash/manual/html_node/Bourne-Shell-Builtins.html)
+- Manual de referencia de GNU Bash, [The Set Builtin" (`set -e`, `set -u`, `set -o pipefail`)](https://www.gnu.org/software/bash/manual/html_node/The-Set-Builtin.html)
 - `man 1 flock` en tu sistema, para el bloqueo
 
 [Return to main page]({{site.baseurl}}/)

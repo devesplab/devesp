@@ -25,9 +25,9 @@ nav_order: 3
 
 ## Medición de IOPS en Linux con fio, iostat, iotop y dstat
 
-Thu 2026Dec10 15:00:00 PST  
+<!-- Thu 2026Dec10 15:00:00 PST  
 Tags ......: fio, iostat, iotop, dstat, sysstat, iops, storage, performance, linux, benchmarking, howto  
-Aplica a : fio 3.36, sysstat 12.6.1 (iostat y sar), iotop 0.6 y dstat (pcp-dstat 6.2.0) en Ubuntu 24.04; los comandos se probaron en un contenedor Ubuntu 24.04 (aarch64)  
+Aplica a : fio 3.36, sysstat 12.6.1 (iostat y sar), iotop 0.6 y dstat (pcp-dstat 6.2.0) en Ubuntu 24.04; los comandos se probaron en un contenedor Ubuntu 24.04 (aarch64)   -->
 
 Guía para medir el rendimiento de almacenamiento (IOPS) en Linux, usar los números como evidencia para justificar un upgrade de nivel de almacenamiento y diagnosticar cuellos de botella de I/O. Explica qué mide cada herramienta (`fio`, `iostat`, `iotop`, `dstat`), cómo leer su salida y cómo montar un ejercicio reproducible en un contenedor.
 

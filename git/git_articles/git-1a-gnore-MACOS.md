@@ -32,9 +32,13 @@ Este sección es especifico a MacOS, pero el concepto de ignorar archivos es apl
 
 Es una buena práctica ignorar ciertos archivos en tu repositorio de Git que no son necesarios para tu proyecto. Un archivo común que debe ser ignorado es `.DS_Store`. Estos archivos son creados por el Finder de macOS para guardar atributos personalizados de una carpeta, como posiciones de iconos y opciones de visualización. No son necesarios para tu proyecto y pueden saturar tu repositorio Git. Para evitar que estos archivos sean rastreados por Git, puedes agregarlos a tu archivo `.gitignore`.
 
-> En **MACOS X** ignoremos las carpetas ocultas nombradas `.DS_Store` [^1].<br>
+## Procedimiento
+
+En **MACOS X** ignoremos las carpetas ocultas nombradas `.DS_Store` [^1].
 
 [^1]: Vea esta publicación de stackoverflow sobre [ignoring .DS_Store]( http://stackoverflow.com/questions/18393498/gitignore-all-the-ds-store-files-in-every-folder-and-subfolder) activado en cada carpeta primaria y secundaria.
+
+> El articulo [gitingore en Linux](./git-1b-ignore-LINUX.md) muestra como crear `.gitignore`.
 
 Para excluir un archivo tal como `.DS_Store` de toda actividad de git, agregamos el nombre del archivo a `.gitignore`.
 
@@ -72,16 +76,29 @@ Si git status aún muestra `.DS_Store` después de haberlo agregado a tu `.gitig
 
 Para dejar de rastrear `.DS_Store` y asegurarte de que sea ignorado en el futuro, puedes seguir estos pasos:
 
-1. Asegúrate de que `.DS_Store` esté listado en tu archivo `.gitignore`.
-2. Elimina `.DS_Store` del índice (área de preparación) manteniéndolo en tu sistema de archivos local.
-3. Haz commit de los cambios para actualizar el repositorio.
+- Asegúrate de que `.DS_Store` esté listado en tu archivo `.gitignore`.
+- Elimina `.DS_Store` del índice (área de preparación) manteniéndolo en tu sistema de archivos local.
+- Haz commit de los cambios para actualizar el repositorio.
 
 ```bash
 git rm --cached .DS_Store
+
 git add .gitignore
+
 git commit -m "Dejar de rastrear .DS_Store y actualizar .gitignore"
 ```
 
 Esto eliminará `.DS_Store` del repositorio (pero no de tu sistema de archivos local) y asegurará que sea ignorado en el futuro.
 
-[Regresar a la página principal]({{site.baseurl}}/).
+## Referencias
+
+Documentación de GitHub:
+
+- [Documentación de GitHub](https://docs.github.com/es) en Español
+
+Páginas Manuales de Git en linea:
+
+- [git-add](https://git-scm.com/docs/git-add/es)
+- [git-commit](https://git-scm.com/docs/git-commit/es)
+
+[Regresar a la página principal]({{site.baseurl}}/)

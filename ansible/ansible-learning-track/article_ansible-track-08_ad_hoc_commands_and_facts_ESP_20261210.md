@@ -31,7 +31,7 @@ Cómo ejecutar una sola tarea en muchos hosts sin escribir un playbook (un coman
 
 ## Requisitos previos
 
-- Las partes 2 y 3 de esta ruta: 
+- Las partes 2 y 3 de esta ruta:
     - [Tu primer playbook de Ansible](article_ansible-track-02_your_first_ansible_playbook_ESP_20261122.md)
     - [Fundamentos del inventario de Ansible: hosts, grupos, group_vars y host_vars](article_ansible-track-03_ansible_inventory_basics_ESP_20261122.md).
 - `ansible-core` 2.x instalado.

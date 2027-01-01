@@ -86,23 +86,6 @@ Estos puntos provienen de la documentación de GitHub leída en la fecha indicad
 │ La organización puede      │ SSO, política            │ SSO, política        │ aprobación, bloqueo         │
 │ restringir                 │                          │                      │                             │
 └────────────────────────────┴──────────────────────────┴──────────────────────┴─────────────────────────────┘
-
-┌──────────────────────────────────┬───────────────────────────────────────┬─────────────────────────────────┐
-│ Propiedad                        │ Token classic                         │ Clave SSH                       │
-╞══════════════════════════════════╪═══════════════════════════════════════╪═════════════════════════════════╡
-│ Se usa para                      │ Git por HTTPS, API                    │ Git por SSH, firma de commits   │
-├──────────────────────────────────┼───────────────────────────────────────┼─────────────────────────────────┤
-│ Funciona con Git por HTTPS       │ sí                                    │ no                              │
-├──────────────────────────────────┼───────────────────────────────────────┼─────────────────────────────────┤
-│ Control de alcance               │ scopes amplios, todos los repos a los │ ninguno: el acceso de tu cuenta │
-│                                  │ que accedes                           │                                 │
-├──────────────────────────────────┼───────────────────────────────────────┼─────────────────────────────────┤
-│ Caduca                           │ tú eliges (define una)                │ no                              │
-├──────────────────────────────────┼───────────────────────────────────────┼─────────────────────────────────┤
-│ Se elimina tras un año sin uso   │ sí                                    │ sí                              │
-├──────────────────────────────────┼───────────────────────────────────────┼─────────────────────────────────┤
-│ La organización puede restringir │ bloqueo, restricción                  │ autorización SSO                │
-└──────────────────────────────────┴───────────────────────────────────────┴─────────────────────────────────┘
 ```
 
 Notas sobre la tabla:
@@ -232,11 +215,18 @@ Las organizaciones pueden restringir los tokens classic y exigir aprobación par
 
 ## Referencias
 
-- Documentación de GitHub, "About authentication to GitHub": https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github
-- Documentación de GitHub, "Managing your personal access tokens": https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens
-- Documentación de GitHub, "About SSH": https://docs.github.com/en/authentication/connecting-to-github-with-ssh/about-ssh
-- Documentación de GitHub, "Caching your GitHub credentials in Git": https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git
-- Documentación de GitHub, "Token expiration and revocation": https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/token-expiration-and-revocation
-- Documentación de Git, `git credential`: https://git-scm.com/docs/git-credential
+Documentación de GitHub:
+
+- [Documentación de GitHub](https://docs.github.com/es) en Español
+- [About authentication to GitHub](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github)
+- [Managing your personal access tokens](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)
+- [About SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/about-ssh)
+- [Caching your GitHub credentials in Git](https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git)
+- [Token expiration and revocation](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/token-expiration-and-revocation)
+
+Documentación de Git:
+
+- Libro [Pro Git](https://git-scm.com/book/es/v2) en Español
+- [`git credential`](https://git-scm.com/docs/git-credential)
 
 [Return to main page]({{site.baseurl}}/)

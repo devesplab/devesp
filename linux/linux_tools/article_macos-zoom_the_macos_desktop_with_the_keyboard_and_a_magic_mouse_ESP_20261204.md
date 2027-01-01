@@ -145,7 +145,8 @@ Si la tecla modificadora nunca se cambió del valor predeterminado, es posible q
 
 ## Referencias
 
-- Apple Support, macOS User Guide: "Zoom in on items on Mac"
-- Apple Support, macOS User Guide: "Use Multi-Touch gestures on your Mac" (sección de Magic Mouse)
+- Apple Support, [macOS User Guide](https://support.apple.com/guide/mac-help/welcome/mac):
+  - "Zoom in on items on Mac"
+  - "Use Multi-Touch gestures on your Mac" (sección de Magic Mouse)
 
 [Return to main page]({{site.baseurl}}/)

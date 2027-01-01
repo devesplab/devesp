@@ -31,17 +31,18 @@ En ocasiones deseamos omitir, o no rastrear cambios a archivos o carpetas que no
 
 En este ejemplo ignoremos las carpetas nombradas `miArchivoExcluido`.
 
-> Vea el articulo relacionado con [Ignorar Arc hivos de Git](./git_articles/git_1a_ignore.md).
+## Procedimiento
 
-Este comando encuentra toda carpeta que tiene el patrón `miArchivoExcluido` como parte del nombre de la carpeta.
-
-El comando se ejecuta dentro del repositorio local y borra todas las carpetas que encuentra que coincide con la expresion regular especificada por el argumento a `-name`.
+Usa touch para crear un archivo `.gitignore` global.
 
 ```bash
--> find . -name miArchivoExcluido -print0 | xargs -0 git rm --ignore-unmatch??
+-> touch /Users/devuser/.gitignore
 ```
 
-Crear un archivo `.gitignore` global.
+{: .note }
+El archivo .gitignore no existe en el sistema por defecto. Debemos crearlo y agregar contenido en el.
+
+Usa el comando echo para escribir el nombre del archivo a excluir.
 
 ```bash
 -> echo "miArchivoExcluido" > /Users/devuser/.gitignore
@@ -78,4 +79,18 @@ Lo configuración anterior indica que no queremos enviar archivos de tipo ISO, L
 Podemos añadir mas patrones de expresiones regulares según sea necesario. <br>
 La entrada `.*` ignora archivos ocultos como `.bashrc`.
 
-[Regresar a la página principal]({{site.baseurl}}/).
+Es de notar que podemos crear `~/.gitignore` en `$HOME` o dentro del repositorio en el que estamos trabajando.
+
+## Referencias
+
+Documentación de GitHub:
+
+- [Documentación de GitHub](https://docs.github.com/es) en Español
+
+Páginas Manuales de Git en linea:
+
+- [git-config](https://git-scm.com/docs/git-config/es)
+- [git-add](https://git-scm.com/docs/git-add/es)
+- [git-commit](https://git-scm.com/docs/git-commit/es)
+
+[Regresar a la página principal]({{site.baseurl}}/)

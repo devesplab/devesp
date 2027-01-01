@@ -507,7 +507,7 @@ Los agentes olvidan las claves cuando se detienen. Ejecuta `ssh-add` de nuevo o 
 
 ## Siguiente en esta ruta
 
-Este es el último artículo de la ruta de aprendizaje de Git. Buenas direcciones a partir de aquí:
+Buenas direcciones a partir de aquí:
 
 - Practica toda la ruta de nuevo en un proyecto real con un compañero: clona, crea ramas, haz push, revisa y fusiona.
 - Lee los capítulos del libro "Pro Git" sobre los componentes internos de Git y sobre los flujos de trabajo de colaboración.
@@ -515,11 +515,19 @@ Este es el último artículo de la ruta de aprendizaje de Git. Buenas direccione
 
 ## Referencias
 
-- Documentación de Git, `git credential`: https://git-scm.com/docs/git-credential
-- Documentación de Git, "Credential Storage": https://git-scm.com/book/en/v2/Git-Tools-Credential-Storage
-- Documentación de Git, `git config` (`core.sshCommand`, `url.<base>.insteadOf`): https://git-scm.com/docs/git-config
-- Documentación de Git, "Git on the Server: Generating Your SSH Public Key": https://git-scm.com/book/en/v2/Git-on-the-Server-Generating-Your-SSH-Public-Key
-- Páginas de manual de OpenSSH: https://www.openssh.com/manual.html
-- Documentación de GitHub, "Authentication": https://docs.github.com/en/authentication
+Documentación de Git:
+
+- [Documentación de Authentication](https://docs.github.com/es/authentication)
+- [git-credential](https://git-scm.com/docs/git-credential)
+- [Herramientas de Git - Almacenamiento de credenciales](https://git-scm.com/book/es/v2/Herramientas-de-Git-Almacenamiento-de-credenciales)
+- [`git config` (`core.sshCommand`, `url.<base>.insteadOf`)](https://git-scm.com/docs/git-config)
+
+Libro Pro Git:
+
+- [Git en el Servidor - Generando tu clave pública SSH](https://git-scm.com/book/es/v2/Git-en-el-Servidor-Generando-tu-clave-p%c3%bablica-SSH)
+
+Páginas de manual de OpenSSH:
+
+- [OpenSSH](https://www.openssh.com/manual.html)
 
 [Return to main page]({{site.baseurl}}/)

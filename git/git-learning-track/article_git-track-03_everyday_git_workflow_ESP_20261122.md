@@ -31,7 +31,9 @@ Los comandos que usas todos los días: preparar archivos y carpetas, revisar cam
 
 ## Requisitos previos
 
-- Las partes 1 y 2 de esta serie: "What Git Is and Your First Repository" y "Setting Up Git".
+- Las partes 1 y 2 de esta serie: 
+  - [Qué es Git y tu primer repositorio](./article_git-track-01_what_git_is_and_your_first_repository_ESP_20261122.md)
+  - [Configuración de Git](./article_git-track-02_setting_up_git_ESP_20261122.md)
 - Un repositorio con una identidad configurada. Los ejemplos usan `~/code/myapp-development` y `jdoe <jdoe@example.com>`.
 - Los ejemplos comienzan con esta estructura de carpetas, creada en un repositorio nuevo:
 
@@ -423,13 +425,18 @@ Git rastrea archivos, no carpetas. Una carpeta sin archivos es invisible. Coloca
 
 ## Siguiente en esta serie
 
-- Git Track 04: Ramas y fusión
+- Track 04: [Ramas y fusión](./git-learning-track/article_git-track-04_branches_and_merging_ESP_20261122.md)
 
 ## Referencias
 
-- Git documentation, "Recording Changes to the Repository": https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository
-- Git documentation, `gitignore`: https://git-scm.com/docs/gitignore
-- Git documentation, `git restore`: https://git-scm.com/docs/git-restore
-- Git documentation, `git rm`: https://git-scm.com/docs/git-rm
+Documentación de Git:
+
+- [Guardando cambios en el Repositorio](https://git-scm.com/book/es/v2/Fundamentos-de-Git-Guardando-cambios-en-el-Repositorio)
+- [gitignore](https://git-scm.com/docs/gitignore)
+
+Páginas Manuales de Git en linea:
+
+- [git-restore](https://git-scm.com/docs/git-restore/es)
+- [git-rm](https://git-scm.com/docs/git-rm/es)
 
 [Return to main page]({{site.baseurl}}/)
